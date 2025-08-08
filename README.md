@@ -2,14 +2,14 @@
 
 <h1 align="center">
   <br>
-  <a href="https://github.com/seanseany/blockchain.js/"><img src="https://raw.githubusercontent.com/seanseany/blockchain-cli/master/img/logo.png" width="300"></a>
+  <a href="https://github.com/seanseany/blockchain.js/"><img src="https://raw.githubusercontent.com/seanseany/blockchain-cli/master/img/logo.png" width="200"></a>
   <br>
     Blockchain CLI
   <br>
 </h1>
 
 
-<h4 align="center">A command-line interface of a blockchain.</h4>
+<h4 align="center">A minimal blockchain command-line interface.</h4>
 
 <p align="center">
   <a href="https://badge.fury.io/js/blockchain-cli">
@@ -35,13 +35,6 @@
 ## 📦 Installation
 
 To install this application, you'll need [Node.js](https://nodejs.org/en/download/) (which comes with [npm](http://npmjs.com)) installed on your computer. From your command line:
-
-#### NPM
-
-```bash
-$ npm install blockchain-cli -g
-$ blockchain
-```
 
 #### Source
 
